@@ -2,7 +2,7 @@
 
 ## 游戏引导
 
-- 开始游玩
+- [开始游玩](https://github.com/MirrorTree-MC/MirrorWiki-CN/wiki/Getting_Started_with_Farmer's_Delight.md)
 
 ## 工作站点方块
 
