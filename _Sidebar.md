@@ -1,4 +1,4 @@
-# [Home](https://github.com/MirrorTree-MC/MirrorWiki-CN/wiki)
+# [主页](https://github.com/MirrorTree-MC/MirrorWiki-CN/wiki)
 
 ## 额外游戏内容模组
 
