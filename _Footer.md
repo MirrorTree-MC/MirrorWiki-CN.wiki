@@ -1,3 +1,2 @@
----
-⬅️ [Previous Page](Previous-Page) | 📜 [Table of Contents](Home) | ➡️ [Next Page](Next-Page)  
-🏠 [Back to Repository](https://github.com/your-repo) | 📝 [Edit this Wiki](https://github.com/your-repo/wiki/_edit)  
+© 2025 MirrorTree.  
+Latest version: v1.0.0 | Maintained by [MirrorTree](https://github.com/MirrorTree-MC).  
