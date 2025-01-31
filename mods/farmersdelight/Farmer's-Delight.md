@@ -1,4 +1,4 @@
-这里是农夫乐事模组介绍导航栏。内容主要基于原始英文 Wiki [Farmer's Delight](https://github.com/vectorwing/FarmersDelight/wiki)，在 AI 辅助下翻译而来。
+这里是农夫乐事模组介绍导航栏。内容主要基于原始英文 Wiki [Farmer's Delight](https://github.com/vectorwing/FarmersDelight/wiki)，在 AI 辅助下翻译而来。MC 百科中也提供了一些中文翻译，可以一并参考：[农夫乐事](https://www.mcmod.cn/class/2820.html)。
 
 ## 游戏引导
 
