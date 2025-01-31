@@ -6,7 +6,7 @@
 
 如果在野生作物中使用骨粉，它会在附近略微繁殖，让玩家能获得更多的作物。然而，野生稻偶尔会掉落重复的作物，这与其他高大花卉的情况类似。
 
-![Wild Crops](https://github.com/MirrorTree-MC/MirrorWiki-CN/blob/main/mods/farmersdelight/wild-crops_1.png)
+![Wild Crops](https://github.com/MirrorTree-MC/MirrorWiki-CN/blob/eef438ad8aa39838a332a52e5d1a111ece966be8/mods/farmersdelight/wild-crops_1.png)
 
 ### 海滩植物
 

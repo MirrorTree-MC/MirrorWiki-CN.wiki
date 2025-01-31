@@ -4,7 +4,7 @@
 
 当玩家食用碗中的食物时，会获得一段持续时间不等的**舒适**效果。
 
-![comfort](https://github.com/MirrorTree-MC/MirrorWiki-CN/blob/main/mods/farmersdelight/effect_1.png)
+![comfort](https://github.com/MirrorTree-MC/MirrorWiki-CN/blob/eef438ad8aa39838a332a52e5d1a111ece966be8/mods/farmersdelight/effect_1.png)
 
 舒适状态能让玩家即使饿到无法正常恢复生命值，也能保持自然恢复。这会通过生命值条上滚动的**银色光泽**来显示。
 
@@ -12,7 +12,7 @@
 
 当玩家食用盘子里的食物时，会获得持续时间不等的**滋养**效果。
 
-![nourishment](https://github.com/MirrorTree-MC/MirrorWiki-CN/blob/main/mods/farmersdelight/effect_2.png)
+![nourishment](https://github.com/MirrorTree-MC/MirrorWiki-CN/blob/eef438ad8aa39838a332a52e5d1a111ece966be8/mods/farmersdelight/effect_2.png)
 
 营养能防止玩家因奔跑、跳跃和攻击怪物等消耗体力的行为而感到饥饿或饱食度下降。这实际上将饥饿值条延长到了饱食度上限之外，从而推迟了玩家再次进食的时间。
 
