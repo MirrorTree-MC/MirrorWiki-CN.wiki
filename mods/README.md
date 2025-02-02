@@ -4,6 +4,9 @@
 
 - [AdventureZ](https://github.com/Globox1997/AdventureZ)
   - [AdventureZ Wiki](https://globox1997.github.io/wiki/mods/AdventureZ/)
+  - [mcmod.cn](https://www.mcmod.cn/class/5052.html)
+  - > ![NOTE]
+    > It is highly recomended to look up the wiki yourself.
 - [Alloy Forgery](https://github.com/wisp-forest/alloy-forgery)
   - [Alloy Forgery Wiki](https://docs.wispforest.io/alloy-forgery/home/)
 - [Biomes O' Plenty](https://github.com/Glitchfiend/BiomesOPlenty)
