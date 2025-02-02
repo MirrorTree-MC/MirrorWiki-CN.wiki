@@ -1,21 +1,26 @@
 # Mod List
 
+> [!NOTE]
+> It is highly recomended to look up the official wiki yourself.
+
 ## Additional Contents
 
 - [AdventureZ](https://github.com/Globox1997/AdventureZ)
   - [AdventureZ Wiki](https://globox1997.github.io/wiki/mods/AdventureZ/)
   - [mcmod.cn](https://www.mcmod.cn/class/5052.html)
-
-> [!NOTE]
-> It is highly recomended to look up the wiki yourself.
-
 - [Alloy Forgery](https://github.com/wisp-forest/alloy-forgery)
   - [Alloy Forgery Wiki](https://docs.wispforest.io/alloy-forgery/home/)
+  - [mcmod.cn](https://www.mcmod.cn/class/4958.html)
 - [Biomes O' Plenty](https://github.com/Glitchfiend/BiomesOPlenty)
-- [Bosses of Mass Destruction Mod](https://github.com/barribob/bosses-of-mass-destruction)
+  - [mcmod.cn](https://www.mcmod.cn/class/108.html)
+- [Bosses of Mass Destruction](https://github.com/barribob/bosses-of-mass-destruction)
+  - [mcmod.cn](https://www.mcmod.cn/class/4660.html)
 - [Farmer's Delight](https://github.com/vectorwing/FarmersDelight)
+  - [mcmod.cn](https://www.mcmod.cn/class/2820.html)
 - [Mythic Metals](https://github.com/Noaaan/MythicMetals)
+  - [mcmod.cn](https://www.mcmod.cn/class/5297.html)
 - [Serene Seasons](https://github.com/Glitchfiend/SereneSeasons)
+  - [mcmod.cn](https://www.mcmod.cn/class/1132.html)
 
 ## Hud Enhancements
 
