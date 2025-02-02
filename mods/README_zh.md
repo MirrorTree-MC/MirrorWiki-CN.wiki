@@ -26,8 +26,8 @@
 - [Colorful Subtitles](https://github.com/haykam821/Colorful-Subtitles)
 - [CustomHUD](https://github.com/Minenash/CustomHUD)
 - [Modern UI](https://github.com/BloCamLimb/ModernUI-MC)
-- [Xaero's Minimap](https://www.mcmod.cn/class/1701.html) (Closed Source)
-- [Xaero's World Map](https://www.mcmod.cn/class/1483.html) (Closed Source)
+- [Xaero's Minimap](https://www.mcmod.cn/class/1701.html) （闭源）
+- [Xaero's World Map](https://www.mcmod.cn/class/1483.html) （闭源）
 
 ## 生活质量提升
 
@@ -39,7 +39,7 @@
 - [Iris](https://github.com/IrisShaders/Iris)
 - [LambDynamicLights](https://github.com/LambdAurora/LambDynamicLights)
 - [Litematica](https://github.com/maruohon/litematica)
-- [Loaded Mods Checker](https://github.com/Phoupraw/LoadedModsChecker) (Not Working)
+- [Loaded Mods Checker](https://github.com/Phoupraw/LoadedModsChecker) （无效）
 - [Modmenu](https://github.com/TerraformersMC/ModMenu)
 - [Neat](https://github.com/VazkiiMods/Neat)
 - [Presence Footsteps](https://github.com/Sollace/Presence-Footsteps)
@@ -93,12 +93,12 @@
 
 ### 额外游戏内容（服务器端）
 
-- [Dungeons and Taverns](https://www.mcmod.cn/class/10835.html) (Closed Source)
+- [Dungeons and Taverns](https://www.mcmod.cn/class/10835.html) （闭源）
 - [When Dungeons Arise](https://www.mcmod.cn/class/3607.html)
 - [When Dungeons Arise - Seven Seas](https://www.mcmod.cn/class/13131.html)
 - [Moog's Voyager Structures](https://www.mcmod.cn/class/8583.html)
 - [Repurposed Structures](https://www.mcmod.cn/class/4518.html)
-- [Sky Villages](https://www.mcmod.cn/class/5142.html) (Closed Source)
+- [Sky Villages](https://www.mcmod.cn/class/5142.html) （闭源）
 - [Structory](https://www.mcmod.cn/class/6793.html)
 - [Towns and Towers](https://www.mcmod.cn/class/7000.html)
 - [Terralith](https://www.mcmod.cn/class/4557.html)
